@@ -1,0 +1,12 @@
+age
+blood_pressure
+blood_glucose
+serum_creatinine
+egfr
+albumin_urine
+hemoglobin
+bmi
+sodium
+potassium
+cholesterol
+smoking
